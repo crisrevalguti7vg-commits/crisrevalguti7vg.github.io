@@ -1,0 +1,10 @@
+.btn {
+  display:inline-block;
+  padding:12px 20px;
+  background:#e67e22;
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.btn:hover { background:#c56a1c; }
